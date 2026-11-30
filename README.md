@@ -113,3 +113,5 @@ Open to internships, collaboration and interesting side projects.
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:6366F1,100:8B5CF6&height=140&section=footer" width="100%" alt="" />
+
+<!-- Last updated: 2026-11-30 -->
