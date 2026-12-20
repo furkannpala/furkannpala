@@ -60,20 +60,13 @@ learning:  [ Spring Boot, React, System Design ]
 
 ## 📌 Featured Projects
 
-### 🏆 [SportsManager](https://github.com/furkannpala/SportsManager)
-Java desktop application for managing sports teams and club operations. Built as a Maven project with a layered `com.sportsmanager` package structure and a dedicated unit test suite. My longest-running original project — 85+ commits.
+### 🛡️ [Bunker](https://bunker.community)
+Free, ad-free app for hanging out with friends: voice channels, 4K screen sharing, camera, chat and your own servers with roles and permissions. Comes with a per-channel music bot, time-based ranks and game activity, plus instant meetings that guests can join by link without an account. Runs on Windows, macOS, Linux and in the browser.
 
-![Java](https://img.shields.io/badge/Java-8B5CF6?style=flat-square&logo=openjdk&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-8B5CF6?style=flat-square&logo=apachemaven&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-8B5CF6?style=flat-square&logo=junit5&logoColor=white)
-
-### 🎥 [Real-time Face Blurring](https://github.com/furkannpala/Real-time-Face-Blurring)
-Detects faces in a live webcam stream and blurs them on the fly. Uses OpenCV's Haar cascade classifier, so it stays fast enough for real-time processing on ordinary hardware without a GPU.
-
-![Python](https://img.shields.io/badge/Python-8B5CF6?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-8B5CF6?style=flat-square&logo=opencv&logoColor=white)
-![Haar Cascade](https://img.shields.io/badge/Haar_Cascade-8B5CF6?style=flat-square)
-
+![Windows](https://img.shields.io/badge/Windows-8B5CF6?style=flat-square&logo=windows&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-8B5CF6?style=flat-square&logo=apple&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-8B5CF6?style=flat-square&logo=linux&logoColor=white)
+![Web](https://img.shields.io/badge/Web-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white)
 
 ### 🍳 [ChefSpecials](https://github.com/furkannpala/ChefSpecials)
 Flutter mobile app for discovering and sharing recipes. Contributed as part of a team project.
